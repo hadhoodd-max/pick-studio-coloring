@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PICK STUDIO — Coloring Books for Kids</title>
+<meta name="description" content="Discover our curated collection of kids' coloring books on Amazon — animals, space, sports, life skills, and cute fruit characters. Fun, creative, and screen-free entertainment for children of all ages.">
+<meta name="keywords" content="coloring books for kids, kids coloring book, animal coloring book, space coloring book, kids activity book, PICK STUDIO">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --black:#141414;
+    --ink:#1c1a17;
+    --orange:#FF7A1A;
+    --orange-deep:#E8630A;
+    --amber:#FFB347;
+    --paper:#FFFFFF;
+    --white:#FFFFFF;
+    --line:#EDE2D3;
+    --shadow: 0 18px 40px rgba(20,20,20,0.10);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Nunito', sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.7;
+  }
+  h1,h2,h3,.brand{font-family:'Baloo 2', sans-serif;}
+  a{text-decoration:none; color:inherit;}
+  img{max-width:100%; display:block;}
+  .container{max-width:1180px; margin:0 auto; padding:0 24px;}
+
+  .topbar{background:var(--black); color:var(--white); font-size:13px;}
+  .topbar .container{
+    display:flex; justify-content:space-between; align-items:center;
+    padding-top:9px; padding-bottom:9px; flex-wrap:wrap; gap:6px;
+  }
+  .topbar .tag{color:var(--amber); font-weight:700;}
+
+  nav.header{
+    background:var(--white);
+    border-bottom:1px solid var(--line);
+    position:sticky; top:0; z-index:50;
+  }
+  nav.header .container{
+    display:flex; align-items:center; justify-content:space-between;
+    padding-top:14px; padding-bottom:14px;
+  }
+  .brand{display:flex; align-items:center; gap:10px; font-size:21px; font-weight:700;}
+  .brand img{width:42px; height:42px; border-radius:50%; object-fit:cover;}
+  .brand span.pick{color:var(--black);}
+  .brand span.studio{color:var(--orange);}
+  .nav-links{display:flex; gap:28px; font-size:15px; font-weight:600;}
+  .nav-links a{opacity:.75; transition:opacity .2s;}
+  .nav-links a:hover{opacity:1; color:var(--orange-deep);}
+
+  .banner{width:100%; overflow:hidden; padding:24px 0 0;}
+  .banner .container{border-radius:16px; overflow:hidden; box-shadow:var(--shadow);}
+  .banner img{width:100%; height:auto; display:block;}
+
+  .section-head{text-align:center; max-width:640px; margin:0 auto 52px;}
+  .section-head .kicker{
+    color:var(--orange-deep); font-weight:800; font-size:13px;
+    letter-spacing:.06em; display:block; margin-bottom:10px; text-transform:uppercase;
+  }
+  .section-head h2{font-size:clamp(26px, 4vw, 38px); font-weight:700;}
+  .section-head p{color:#6b6255; margin-top:12px; font-size:16px;}
+
+  .products{padding:70px 0 40px;}
+  .grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:28px;}
+
+  .card{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:16px;
+    overflow:hidden;
+    display:flex; flex-direction:column;
+    transition:transform .2s ease, box-shadow .2s ease;
+    position:relative;
+  }
+  .card:hover{transform:translateY(-6px); box-shadow:var(--shadow);}
+  .card .badge{
+    position:absolute; top:14px; left:14px;
+    background:var(--black); color:var(--amber);
+    font-size:12px; font-weight:700; padding:5px 12px;
+    border-radius:999px; z-index:2;
+  }
+  .card .imgspot{
+    aspect-ratio:3/4;
+    background:#FFFFFF;
+    display:flex; align-items:center; justify-content:center;
+    border-bottom:1px solid var(--line);
+    overflow:hidden;
+    padding:10px;
+  }
+  .card .imgspot img{width:100%; height:100%; object-fit:contain;}
+
+  .card .body{
+    padding:22px 20px 24px;
+    display:flex; flex-direction:column; gap:10px; flex:1;
+  }
+  .card .cat{font-size:12px; font-weight:700; color:var(--orange-deep); letter-spacing:.03em; text-transform:uppercase;}
+  .card h3{font-size:17px; font-weight:700; line-height:1.4;}
+  .card .age{
+    display:inline-flex; align-items:center; gap:6px;
+    font-size:12.5px; font-weight:700; color:#4a463f;
+    background:#FFF3E6; border-radius:999px; padding:4px 12px; width:fit-content;
+  }
+  .card .desc{font-size:14px; color:#6b6255;}
+  .card .review{
+    background:#FFF6EC;
+    border-left:3px solid var(--orange);
+    border-radius:6px;
+    padding:10px 12px;
+    font-size:13.5px;
+    color:#4a463f;
+    flex:1;
+  }
+  .card .review .label{
+    display:block;
+    font-family:'Baloo 2', sans-serif;
+    font-weight:700;
+    font-size:12px;
+    color:var(--orange-deep);
+    margin-bottom:4px;
+  }
+  .card .cta{
+    margin-top:6px;
+    display:flex; align-items:center; justify-content:center; gap:8px;
+    background:var(--orange); color:var(--black);
+    font-family:'Baloo 2', sans-serif; font-weight:700; font-size:15px;
+    padding:13px; border-radius:9px;
+    transition:background .15s ease, transform .15s ease;
+  }
+  .card .cta:hover{background:var(--black); color:var(--orange);}
+  .card .cta svg{width:16px; height:16px;}
+
+  .disclosure-inline{
+    text-align:center; font-size:12.5px; color:#9a9284;
+    margin-top:50px; padding-top:24px; border-top:1px dashed var(--line);
+  }
+
+  .trust{
+    background:var(--white);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    padding:34px 0; margin-top:80px;
+  }
+  .trust .container{
+    display:flex; justify-content:space-around; flex-wrap:wrap; gap:24px; text-align:center;
+  }
+  .trust .item{
+    display:flex; flex-direction:column; align-items:center; gap:8px;
+    font-size:13px; font-weight:700; color:#4a463f; max-width:170px;
+  }
+  .trust .item svg{width:30px; height:30px; color:var(--orange);}
+
+  .final-cta{
+    background:linear-gradient(120deg, var(--black), #262220);
+    color:var(--white); text-align:center;
+    padding:90px 0; margin-top:90px;
+    position:relative; overflow:hidden;
+  }
+  .final-cta::before{
+    content:""; position:absolute; inset:0;
+    background:repeating-linear-gradient(45deg, rgba(255,122,26,.05) 0 2px, transparent 2px 40px);
+  }
+  .final-cta .container{position:relative; z-index:2;}
+  .final-cta h2{font-size:clamp(24px, 4vw, 36px); font-weight:700; margin-bottom:16px;}
+  .final-cta p{color:#cfc9be; max-width:520px; margin:0 auto 32px;}
+  .btn{
+    display:inline-block; font-family:'Baloo 2', sans-serif; font-weight:700;
+    font-size:16px; padding:16px 34px; border-radius:10px;
+    background:var(--orange); color:var(--black);
+    box-shadow:0 10px 24px rgba(255,122,26,.35);
+    transition:transform .15s ease, background .15s ease;
+  }
+  .btn:hover{transform:translateY(-3px); background:var(--amber);}
+
+  footer{background:var(--black); color:#9a9284; padding:40px 0 26px; font-size:13px;}
+  footer .container{
+    display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;
+  }
+  footer .brand{color:var(--white); font-size:17px;}
+  footer .foot-links{display:flex; gap:20px;}
+  footer .foot-links a:hover{color:var(--orange);}
+  .disclosure-box{
+    max-width:1180px; margin:0 auto 24px; padding:0 24px;
+    color:#7c7669; font-size:12px; line-height:1.8;
+  }
+
+  @media (max-width:960px){ .grid{grid-template-columns:repeat(2, 1fr);} }
+  @media (max-width:640px){
+    .nav-links{display:none;}
+    .grid{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion: reduce){ *{transition:none !important; scroll-behavior:auto !important;} }
+  :focus-visible{outline:3px solid var(--orange); outline-offset:2px;}
+</style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container">
+      <span>🎨 New titles added every month</span>
+      <span class="tag">Available on Amazon</span>
+    </div>
+  </div>
+
+  <nav class="header">
+    <div class="container">
+      <div class="brand"><img src="images/logo.jpg" alt="PICK STUDIO"> <span class="pick">PICK</span> <span class="studio">STUDIO</span></div>
+      <div class="nav-links">
+        <a href="#books">Books</a>
+        <a href="#trust">Why Kids Love Them</a>
+        <a href="#footer-disclosure">Disclosure</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="banner">
+    <div class="container">
+      <img src="images/banner.jpg" alt="PICK STUDIO — We Find. You Decide.">
+    </div>
+  </div>
+
+  <main class="products" id="books" style="padding-top:70px;">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Our Coloring Book Collection</span>
+        <h2>Coloring Books Kids Actually Love</h2>
+        <p>Fun, creative, screen-free activities for every age — from cute animals to space adventures.</p>
+      </div>
+
+      <div class="grid">
+
+        <div class="card">
+          <span class="badge">Ages 3–8</span>
+          <div class="imgspot"><img src="images/product-01.jpg" alt="Cute Animal Friends Coloring Book"></div>
+          <div class="body">
+            <span class="cat">Animal Coloring Book</span>
+            <h3>Cute Animal Friends Coloring Book</h3>
+            <span class="age">🐾 Ages 3–8 · 25 Pages</span>
+            <p class="desc">25 adorable, easy-to-color animal illustrations with bold outlines — perfect for crayons, colored pencils, and markers.</p>
+            <div class="review"><span class="label">✍️ Our Take</span>The bold, simple outlines make this a great pick for younger kids who are just starting out with coloring — big shapes mean less frustration and more fun.</div>
+            <a href="https://amzn.to/3TQuR6A" class="cta" target="_blank" rel="nofollow sponsored noopener">
+              Buy on Amazon
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="imgspot"><img src="images/product-02.jpg" alt="Kids & Animal Friends Coloring Book"></div>
+          <div class="body">
+            <span class="cat">Nature Coloring Book</span>
+            <h3>Kids & Animal Friends Coloring Book</h3>
+            <span class="age">🌳 Ages 9–12 · 22 Pages</span>
+            <p class="desc">22 nature-themed scenes with kids, farm animals, forest creatures, and lakes — large 8.5×11 single-sided pages.</p>
+            <div class="review"><span class="label">✍️ Our Take</span>The single-sided pages are a thoughtful touch — no bleed-through means kids can safely use markers without ruining the page behind it.</div>
+            <a href="https://amzn.to/4wZvlG1" class="cta" target="_blank" rel="nofollow sponsored noopener">
+              Buy on Amazon
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="badge">Ages 6–9</span>
+          <div class="imgspot"><img src="images/product-03.jpg" alt="Space Quest Coloring Book"></div>
+          <div class="body">
+            <span class="cat">Space Coloring Book</span>
+            <h3>Space Quest: Coloring Book for Young Astronauts</h3>
+            <span class="age">🚀 Ages 6–9 · 30 Pages</span>
+            <p class="desc">30 hand-drawn space scenes — rockets, planets, astronauts, and friendly aliens for a fun galactic coloring adventure.</p>
+            <div class="review"><span class="label">✍️ Our Take</span>A great pick for kids who are into space and science — the illustrations are detailed enough to stay interesting without being overwhelming.</div>
+            <a href="https://amzn.to/4vPpa6u" class="cta" target="_blank" rel="nofollow sponsored noopener">
+              Buy on Amazon
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="imgspot"><img src="images/product-04.jpg" alt="Little Explorers & Life Skills Coloring Book"></div>
+          <div class="body">
+            <span class="cat">Life Skills Coloring Book</span>
+            <h3>Little Explorers & Life Skills Coloring Book</h3>
+            <span class="age">🌟 Ages 4–8 · 25 Pages</span>
+            <p class="desc">25 pages of kids swimming, reading, camping, and helping others — building confidence and positive habits through coloring.</p>
+            <div class="review"><span class="label">✍️ Our Take</span>We like that this one goes beyond just coloring — each scene models a positive activity or value, which makes it a nice pick for parents who want more than entertainment.</div>
+            <a href="https://amzn.to/4wo3ZJK" class="cta" target="_blank" rel="nofollow sponsored noopener">
+              Buy on Amazon
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="badge">Ages 8–12</span>
+          <div class="imgspot"><img src="images/product-05.jpg" alt="Let's Play Sports Coloring Book"></div>
+          <div class="body">
+            <span class="cat">Sports Coloring Book</span>
+            <h3>Let's Play Sports! A Fun Coloring Adventure</h3>
+            <span class="age">⚽ Ages 8–12 · 30 Pages</span>
+            <p class="desc">30 dynamic sports scenes — soccer, basketball, badminton, and tennis — on large 8.5×11 pages for boys and girls.</p>
+            <div class="review"><span class="label">✍️ Our Take</span>A solid choice for active kids who aren't always drawn to coloring — the sports theme and dynamic poses keep it feeling energetic rather than static.</div>
+            <a href="https://amzn.to/4fpG9pG" class="cta" target="_blank" rel="nofollow sponsored noopener">
+              Buy on Amazon
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="imgspot"><img src="images/product-06.jpg" alt="Cute Fruit Characters Coloring Book"></div>
+          <div class="body">
+            <span class="cat">Toddler Coloring Book</span>
+            <h3>Cute Fruit Characters Coloring Book</h3>
+            <span class="age">🍓 Ages 3–8 · 30 Pages</span>
+            <p class="desc">30 simple, cheerful fruit characters — from a fishing raspberry to a dancing banana — designed for toddlers and preschoolers.</p>
+            <div class="review"><span class="label">✍️ Our Take</span>The simple shapes and friendly faces make this one especially good for toddlers who are coloring with grown-up help for the first time.</div>
+            <a href="https://amzn.to/4wSKRTT" class="cta" target="_blank" rel="nofollow sponsored noopener">
+              Buy on Amazon
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="disclosure-inline">This page contains affiliate links — we may earn a small commission on qualifying purchases at no extra cost to you.</p>
+    </div>
+  </main>
+
+  <section class="trust" id="trust">
+    <div class="container">
+      <div class="item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 6L9 17l-5-5"/></svg>
+        Screen-free fun
+      </div>
+      <div class="item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+        Builds creativity
+      </div>
+      <div class="item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 2v4M16 2v4M4 10h16"/></svg>
+        Great for all ages
+      </div>
+      <div class="item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 12a8 8 0 11-16 0 8 8 0 0116 0z"/><path d="M12 8v4l3 2"/></svg>
+        Hours of quiet play
+      </div>
+      <div class="item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.6l-1-1a5.5 5.5 0 00-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 000-7.8z"/></svg>
+        Perfect gift idea
+      </div>
+    </div>
+  </section>
+
+  <section class="final-cta">
+    <div class="container">
+      <h2>Ready to start coloring?</h2>
+      <p>Follow PICK STUDIO for new coloring book releases every month.</p>
+      <a href="#books" class="btn">Browse All Books</a>
+    </div>
+  </section>
+
+  <div class="disclosure-box" id="footer-disclosure">
+    Disclosure: This page participates in the Amazon Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by linking to Amazon.com. Visitors pay no extra cost when purchasing through these links.
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="brand"><span class="pick" style="color:#fff;">PICK</span> <span class="studio" style="color:var(--orange);">STUDIO</span></div>
+      <div class="foot-links">
+        <a href="#books">Books</a>
+        <a href="#trust">About</a>
+        <a href="#footer-disclosure">Privacy</a>
+      </div>
+      <span>© 2026 All rights reserved</span>
+    </div>
+  </footer>
+
+</body>
+</html>
